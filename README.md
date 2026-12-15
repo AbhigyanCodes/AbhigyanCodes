@@ -22,7 +22,7 @@
 <details>
 <summary>About me</summary>
 
-<img align="right" alt="GIF" height="345px" src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" />
+<img align="right" alt="GIF" height="325px" src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" />
 
 <div align="left">
 
@@ -32,14 +32,13 @@
  *
  * @constructor
  * @name Abhigyan_Patnaik
- * @location Naya Raipur, India.
+ * @location New Delhi, India.
  * @education B.Tech Electronics & Comm. Eng, IIIT Naya Raipur.
- * @internship Former Instrumentation Intern at IUAC, New Delhi.
- * @specialization Embedded Systems, AI/ML & Competitive Programming.
- * @rank LeetCode Guardian (2132) | CodeChef 4-star | Codeforces Specialist.
- * @interests Signal Processing, Robotics, Deep Learning.
- * @hobbies Chess (Vice-Head), Guitar, Basketball.
- * @approachable Yes, especially for hardware/software integration projects.
+ * @experience Intern @ CERN, Geneva | Intern @ IUAC, Delhi.
+ * @specialization Embedded Systems, Edge AI & Algorithms.
+ * @interests Embedded Systems, Edge AI & Robotics.
+ * @hobbies Chess, Guitar, Basketball.
+ * @approachable Yes, open to hardware & AI collaborations.
  *
  * @returns {Object} Abhigyan.
  */
@@ -48,6 +47,10 @@
 </div>
 
 </details>
+
+
+
+
 
 <details> <summary>Technical Toolbox</summary> <div> <p style="display: inline-block;" align="center">
 <kbd>
