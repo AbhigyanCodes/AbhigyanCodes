@@ -100,10 +100,10 @@
 
 <ul> <li><strong>🛸 Autonomous UAV:</strong> Designed a drone using Raspberry Pi and Pixhawk with 90%+ obstacle-avoidance accuracy using LiDAR and MAVLink.</li> <li><strong>🧠 EEG Migraine Prediction:</strong> Built a deep-learning classifier on EEG recordings (512 Hz) using engineered time-frequency features.</li> <li><strong>🏗️ Weld Defect Classification:</strong> Developed a multi-input DL model in PyTorch for aluminum weld defect detection with 85.71% accuracy.</li> <li><strong>💧 PoolSense IoT:</strong> Engineered an IoT monitoring system for pH, turbidity, and chlorine using Arduino and Firebase real-time dashboards.</li> </ul> </details>
 
+<!--
 <details> <summary>Currently Vibing To</summary>
-
 <div align="center"> <a href="https://github.com/novatorem/novatorem"> <img src="https://novatorem-spotify-readme.vercel.app/api/now-playing?user=AbhigyanCodes" alt="Spotify" /> </a> </div> </details>
-
+-->
 
 <details>
   <summary>Currently Vibing To</summary>
@@ -123,12 +123,13 @@
 
 <strong>Mr. Robot - Elliot Alderson</strong> </blockquote> </details>
 
+
 <details> <summary>Free DOSE hit</summary>
-
 <div align="center"><img src="https://readme-jokes.vercel.app/api?theme=monokai" alt="Jokes Card" /></div> </details>
-
 </details>
 
+
+<!--
 <details> <summary>Let's Connect</summary> <table style="border: none"> <tr> <td width="50%" valign="top">
 Let's Build Something Amazing!
 
@@ -144,7 +145,7 @@ Contact Me
 </td> </tr> </table> </details>
 
 </details>
-
+-->
 ![Bottom of pokeball](https://user-images.githubusercontent.com/44261381/209363271-905d2a5e-8a18-44c0-a450-45dddd4d5036.png)
 
 </div>
