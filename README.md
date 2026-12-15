@@ -104,6 +104,19 @@
 
 <div align="center"> <a href="https://github.com/novatorem/novatorem"> <img src="https://novatorem-spotify-readme.vercel.app/api/now-playing?user=AbhigyanCodes" alt="Spotify" /> </a> </div> </details>
 
+
+<details>
+  <summary>Currently Vibing To</summary>
+  <br>
+  <div align="center">
+    <a href="https://open.spotify.com/">
+      <img src="https://novatorem-srma.vercel.app/api" width="450" alt="Spotify Now Playing" />
+    </a>
+  </div>
+</details>
+
+
+
 <details> <summary>Quote</summary>
 
 <blockquote> “A bug is never just a mistake. It represents something bigger. An error of thinking. That makes you who you are.”
