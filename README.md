@@ -95,9 +95,27 @@
 
 </p> </div> </details>
 
+<!--
 <details> <summary>GitHub Stats</summary>
-
 <p align="center"> <img align="center" src="https://www.google.com/search?q=https://github-readme-stats.vercel.app/api%3Fusername%3DAbhigyanCodes%26show_icons%3Dtrue%26theme%3Dtokyonight%26hide_border%3Dtrue" alt="GitHub Stats"> </p> <p align="center"> <img src="https://img.shields.io/badge/-LeetCode_Guardian_(2132)-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" /> <img src="https://img.shields.io/badge/-CodeChef_4_Star_(1844)-5B4638?style=for-the-badge&logo=CodeChef&logoColor=white" /> <img src="https://img.shields.io/badge/-Codeforces_Specialist_(1537)-1f8acb?style=for-the-badge&logo=Codeforces&logoColor=white" /> </p> </details>
+-->
+
+<details>
+  <summary>Competitive Programming</summary>
+  <br>
+  <p align="center">
+    <a href="https://leetcode.com/u/Sudo_Sorcerer/">
+      <img src="https://img.shields.io/badge/-LeetCode_Guardian_(2132)-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode Guardian" />
+    </a>
+    <a href="https://www.codechef.com/users/crash_coder">
+      <img src="https://img.shields.io/badge/-CodeChef_4_Star_(1844)-5B4638?style=for-the-badge&logo=CodeChef&logoColor=white" alt="CodeChef 4 Star" />
+    </a>
+    <a href="https://codeforces.com/profile/Error_Exorcist">
+      <img src="https://img.shields.io/badge/-Codeforces_Specialist_(1537)-1f8acb?style=for-the-badge&logo=Codeforces&logoColor=white" alt="Codeforces Specialist" />
+    </a>
+  </p>
+</details>
+
 
 <details> <summary>Featured Engineering Projects</summary>
 
