@@ -116,10 +116,61 @@
   </p>
 </details>
 
-
+<!--
 <details> <summary>Featured Engineering Projects</summary>
-
 <ul> <li><strong>🛸 Autonomous UAV:</strong> Designed a drone using Raspberry Pi and Pixhawk with 90%+ obstacle-avoidance accuracy using LiDAR and MAVLink.</li> <li><strong>🧠 EEG Migraine Prediction:</strong> Built a deep-learning classifier on EEG recordings (512 Hz) using engineered time-frequency features.</li> <li><strong>🏗️ Weld Defect Classification:</strong> Developed a multi-input DL model in PyTorch for aluminum weld defect detection with 85.71% accuracy.</li> <li><strong>💧 PoolSense IoT:</strong> Engineered an IoT monitoring system for pH, turbidity, and chlorine using Arduino and Firebase real-time dashboards.</li> </ul> </details>
+-->
+
+
+<details>
+<summary>Featured Engineering Projects</summary>
+<br>
+
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <sub>&nbsp;</sub><br>
+      <p><a href="https://github.com/AbhigyanCodes/Autonomous-UAV-with-Obstacle-Avoidance"><strong>Autonomous Obstacle-Avoidance UAV</strong></a></p>
+      <img src="https://img.shields.io/badge/Pixhawk_%2B_RPi_3-21262D?style=flat-square" />
+      <img src="https://img.shields.io/badge/Sensor_Fusion-21262D?style=flat-square" />
+      <img src="https://img.shields.io/badge/MAVLink-21262D?style=flat-square" /><br>
+      <sub>GPS-denied navigation and real-time obstacle avoidance combining 2D RPLIDAR, ultrasonic rangefinders, and OpenCV/TFLite edge vision.</sub><br>
+      <sub>&nbsp;</sub>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <sub>&nbsp;</sub><br>
+      <p><a href="https://github.com/AbhigyanCodes/PoolSense-Smart-Swimming-Pool-Monitor-and-Automation"><strong>PoolSense: Smart Pool Automation</strong></a></p>
+      <img src="https://img.shields.io/badge/Arduino_%2B_RPi_3-21262D?style=flat-square" />
+      <img src="https://img.shields.io/badge/Telemetry-21262D?style=flat-square" />
+      <img src="https://img.shields.io/badge/Patent--Pending-1F6FEB?style=flat-square" /><br>
+      <sub>Automated water-quality monitoring and chemical dosing for pH, turbidity, and chlorine, synced to real-time Firebase dashboards.</sub><br>
+      <sub>&nbsp;</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <sub>&nbsp;</sub><br>
+      <p><a href="https://github.com/AbhigyanCodes/Dome-Aperture-Cavity-Antenna-2.4GHz"><strong>Dome-Aperture Cavity Antenna</strong></a></p>
+      <img src="https://img.shields.io/badge/RF_%2F_Microwave-21262D?style=flat-square" />
+      <img src="https://img.shields.io/badge/EM_Simulation-21262D?style=flat-square" />
+      <img src="https://img.shields.io/badge/S--Parameters-21262D?style=flat-square" /><br>
+      <sub>High-gain dome-aperture cylindrical cavity directional antenna engineered and electromagnetically simulated for 2.4 GHz applications.</sub><br>
+      <sub>&nbsp;</sub>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <sub>&nbsp;</sub><br>
+      <p><a href="https://github.com/AbhigyanCodes/Light-Weight-Weld-Defect-Classifier"><strong>Weld Defect Classifier</strong></a></p>
+      <img src="https://img.shields.io/badge/Deep_Learning-21262D?style=flat-square" />
+      <img src="https://img.shields.io/badge/Industrial_AI-21262D?style=flat-square" />
+      <a href="https://link.springer.com/chapter/10.1007/978-981-95-7884-9_12"><img src="https://img.shields.io/badge/Springer_NCWAM_'25-1F6FEB?style=flat-square" /></a><br>
+      <sub>Hybrid CNN-MLP architecture with OpenCV morphological feature extraction for real-time industrial aluminum weld inspection.</sub><br>
+      <sub>&nbsp;</sub>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 
 <!--
 <details> <summary>Currently Vibing To</summary>
