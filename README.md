@@ -188,12 +188,45 @@
 </details>
 
 
-
+<!--
 <details> <summary>Quote</summary>
 
 <blockquote> “A bug is never just a mistake. It represents something bigger. An error of thinking. That makes you who you are.”
 
 <strong>Mr. Robot - Elliot Alderson</strong> </blockquote> </details>
+-->
+
+<!--
+<details>
+<summary>Quote</summary>
+<br>
+
+<sub><i>“A bug is never just a mistake. It represents something bigger. An error of thinking. That makes you who you are.”</i></sub><br>
+<sub>— <strong>Elliot Alderson</strong>, <i>Mr. Robot</i></sub><br>
+<sub>&nbsp;</sub>
+
+</details>
+-->
+
+
+<details>
+<summary>Quote</summary>
+<br>
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <sub>&nbsp;</sub><br>
+      <sub><i>“A bug is never just a mistake. It represents something bigger. An error of thinking. That makes you who you are.”</i></sub><br>
+      <sub>— <strong>Elliot Alderson</strong>, <i>Mr. Robot</i></sub><br>
+      <sub>&nbsp;</sub>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+
 
 <!--
 <details> <summary>Free DOSE hit</summary>
