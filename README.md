@@ -195,9 +195,11 @@
 
 <strong>Mr. Robot - Elliot Alderson</strong> </blockquote> </details>
 
-
+<!--
 <details> <summary>Free DOSE hit</summary>
 <div align="center"><img src="https://readme-jokes.vercel.app/api?theme=monokai" alt="Jokes Card" /></div> </details>
+-->
+
 </details>
 
 
