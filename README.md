@@ -175,7 +175,7 @@
       <p><strong>EDA &amp; Simulation</strong></p>
       <img src="https://cdn.simpleicons.org/kicad/7097FF" height="44" alt="KiCad" title="KiCad" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/autodesk/E6EDF3" height="34" alt="Autodesk EAGLE" title="Autodesk EAGLE" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/amd/E6EDF3" height="48" alt="AMD / Xilinx Vivado" title="AMD / Xilinx Vivado" /><br>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" height="34" alt="MATLAB" title="MATLAB" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/labview/labview-original.svg" height="34" alt="LabVIEW" title="LabVIEW" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/ansys/FFB71B" height="40" alt="Ansys" title="Ansys" /><br>
-      <sub>&nbsp;</sub><img src="https://dummyimage.com/450x1/0d1117/0d1117.png" width="450" height="1" alt="" />
+      <sub>&nbsp;</sub><img src="https://dummyimage.com/100x1/0d1117/0d1117.png" width="100" height="1" alt="" />
     </td>
   </tr>
   <tr>
