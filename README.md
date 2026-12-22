@@ -95,6 +95,128 @@
 
 </p> </div> </details>
 
+
+
+
+
+
+<details>
+<summary>Technical Toolbox</summary>
+<br>
+
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <sub>&nbsp;</sub><br>
+      <p><strong>Embedded &amp; Edge Systems</strong></p>
+      &nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" height="34" alt="Raspberry Pi" title="Raspberry Pi" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="34" alt="Arduino" title="Arduino" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/nvidia/76B900" height="34" alt="NVIDIA Jetson Nano" title="NVIDIA Jetson Nano" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/espressif/E7352C" height="34" alt="Espressif ESP32" title="Espressif ESP32" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/arm/38BDF8" height="34" alt="Arm (MBED LPC1768)" title="Arm (MBED LPC1768)" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/edgeimpulse/2CEAA3" height="34" alt="Edge Impulse" title="Edge Impulse" />&nbsp;&nbsp;<br>
+      <sub>&nbsp;</sub>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <sub>&nbsp;</sub><br>
+      <p><strong>EDA &amp; Simulation</strong></p>
+      &nbsp;&nbsp;<img src="https://cdn.simpleicons.org/kicad/7097FF" height="34" alt="KiCad" title="KiCad" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/autodesk/E6EDF3" height="34" alt="Autodesk EAGLE" title="Autodesk EAGLE" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/amd/E6EDF3" height="34" alt="AMD / Xilinx Vivado" title="AMD / Xilinx Vivado" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" height="34" alt="MATLAB" title="MATLAB" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/labview/labview-original.svg" height="34" alt="LabVIEW" title="LabVIEW" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/ansys/FFB71B" height="34" alt="Ansys" title="Ansys" />&nbsp;&nbsp;<br>
+      <sub>&nbsp;</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <sub>&nbsp;</sub><br>
+      <p><strong>Languages &amp; Scripting</strong></p>
+      &nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="34" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="34" alt="C++" title="C++" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="34" alt="C / Embedded C" title="C / Embedded C" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/gnubash/4EAA25" height="34" alt="Bash / Shell" title="Bash / Shell" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/latex/E6EDF3" height="34" alt="LaTeX" title="LaTeX" />&nbsp;&nbsp;<br>
+      <sub>&nbsp;</sub>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <sub>&nbsp;</sub><br>
+      <p><strong>Systems &amp; DevOps</strong></p>
+      &nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="34" alt="Linux" title="Linux" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="34" alt="Docker" title="Docker" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="34" alt="Git" title="Git" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/githubactions/2088FF" height="34" alt="GitHub Actions" title="GitHub Actions" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="34" alt="VS Code" title="VS Code" />&nbsp;&nbsp;<br>
+      <sub>&nbsp;</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <sub>&nbsp;</sub><br>
+      <p><strong>AI &amp; Computer Vision</strong></p>
+      &nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="34" alt="PyTorch" title="PyTorch" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="34" alt="TensorFlow / TFLite" title="TensorFlow / TFLite" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="34" alt="OpenCV" title="OpenCV" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="34" alt="scikit-learn" title="scikit-learn" />&nbsp;&nbsp;<br>
+      <sub>&nbsp;</sub>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <sub>&nbsp;</sub><br>
+      <p><strong>Data &amp; Cloud</strong></p>
+      &nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="34" alt="NumPy" title="NumPy" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/pandas/E6EDF3" height="34" alt="Pandas" title="Pandas" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/mysql/58A6FF" height="34" alt="MySQL" title="MySQL" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="34" alt="Firebase" title="Firebase" />&nbsp;&nbsp;<br>
+      <sub>&nbsp;</sub>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+
+
+
+
+
+
+<details>
+<summary>Technical Toolbox</summary>
+<br>
+
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" valign="middle" align="center">
+      <sub>&nbsp;</sub><br>
+      <p><strong>Hardware &amp; Edge</strong></p>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" height="34" alt="Raspberry Pi" title="Raspberry Pi" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/nvidia/76B900" height="34" alt="NVIDIA Jetson Nano" title="NVIDIA Jetson Nano" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="34" alt="Arduino" title="Arduino" /><br>
+      <img src="https://cdn.simpleicons.org/arm/38BDF8" height="44" alt="Arm (MBED LPC1768)" title="Arm (MBED LPC1768)" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/espressif/E7352C" height="34" alt="Espressif ESP32" title="Espressif ESP32" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/edgeimpulse/2CEAA3" height="34" alt="Edge Impulse" title="Edge Impulse" /><br>
+      <sub>&nbsp;</sub><img src="https://dummyimage.com/450x1/0d1117/0d1117.png" width="450" height="1" alt="" />
+    </td>
+    <td width="50%" valign="middle" align="center">
+      <sub>&nbsp;</sub><br>
+      <p><strong>EDA &amp; Simulation</strong></p>
+      <img src="https://cdn.simpleicons.org/kicad/7097FF" height="44" alt="KiCad" title="KiCad" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/autodesk/E6EDF3" height="34" alt="Autodesk EAGLE" title="Autodesk EAGLE" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/amd/E6EDF3" height="48" alt="AMD / Xilinx Vivado" title="AMD / Xilinx Vivado" /><br>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" height="34" alt="MATLAB" title="MATLAB" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/labview/labview-original.svg" height="34" alt="LabVIEW" title="LabVIEW" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/ansys/FFB71B" height="40" alt="Ansys" title="Ansys" /><br>
+      <sub>&nbsp;</sub><img src="https://dummyimage.com/450x1/0d1117/0d1117.png" width="450" height="1" alt="" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="middle" align="center">
+      <sub>&nbsp;</sub><br>
+      <p><strong>Languages &amp; Scripting</strong></p>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="34" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="34" alt="C++" title="C++" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="34" alt="C / Embedded C" title="C / Embedded C" /><br>
+      <img src="https://cdn.simpleicons.org/gnubash/4EAA25" height="34" alt="Bash / Shell" title="Bash / Shell" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/latex/E6EDF3" height="34" alt="LaTeX" title="LaTeX" /><br>
+      <sub>&nbsp;</sub>
+    </td>
+    <td width="50%" valign="middle" align="center">
+      <sub>&nbsp;</sub><br>
+      <p><strong>Systems &amp; DevOps</strong></p>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="34" alt="Linux" title="Linux" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="34" alt="Docker" title="Docker" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="34" alt="Git" title="Git" /><br>
+      <img src="https://cdn.simpleicons.org/githubactions/2088FF" height="34" alt="GitHub Actions" title="GitHub Actions" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="34" alt="VS Code" title="VS Code" /><br>
+      <sub>&nbsp;</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="middle" align="center">
+      <sub>&nbsp;</sub><br>
+      <p><strong>AI &amp; Computer Vision</strong></p>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="34" alt="PyTorch" title="PyTorch" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="34" alt="TensorFlow / TFLite" title="TensorFlow / TFLite" /><br>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="34" alt="OpenCV" title="OpenCV" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="42" alt="scikit-learn" title="scikit-learn" /><br>
+      <sub>&nbsp;</sub>
+    </td>
+    <td width="50%" valign="middle" align="center">
+      <sub>&nbsp;</sub><br>
+      <p><strong>Data &amp; Cloud</strong></p>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="34" alt="NumPy" title="NumPy" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/pandas/E6EDF3" height="34" alt="Pandas" title="Pandas" /><br>
+      <img src="https://cdn.simpleicons.org/mysql/58A6FF" height="34" alt="MySQL" title="MySQL" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="34" alt="Firebase" title="Firebase" /><br>
+      <sub>&nbsp;</sub>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+
+
+
 <!--
 <details> <summary>GitHub Stats</summary>
 <p align="center"> <img align="center" src="https://www.google.com/search?q=https://github-readme-stats.vercel.app/api%3Fusername%3DAbhigyanCodes%26show_icons%3Dtrue%26theme%3Dtokyonight%26hide_border%3Dtrue" alt="GitHub Stats"> </p> <p align="center"> <img src="https://img.shields.io/badge/-LeetCode_Guardian_(2132)-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" /> <img src="https://img.shields.io/badge/-CodeChef_4_Star_(1844)-5B4638?style=for-the-badge&logo=CodeChef&logoColor=white" /> <img src="https://img.shields.io/badge/-Codeforces_Specialist_(1537)-1f8acb?style=for-the-badge&logo=Codeforces&logoColor=white" /> </p> </details>
