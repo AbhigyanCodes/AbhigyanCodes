@@ -81,10 +81,10 @@
 
   </td>
     <td valign="middle" align="center" width="270">
-      <img src="https://cdn.simpleicons.org/github/E6EDF3" height="240" alt="GitHub" title="GitHub" />
       <!--
-      <img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" height="240" alt="GitHub" title="GitHub" />
+      <img src="https://cdn.simpleicons.org/github/E6EDF3" height="240" alt="GitHub" title="GitHub" />
       -->
+      <img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" height="240" alt="GitHub" title="GitHub" />
     </td>
   </tr>
 </table>
