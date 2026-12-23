@@ -52,7 +52,15 @@
 </details>
 
 
+<details open>
+<summary>About me</summary>
+<br>
 
+<p align="center">
+  <img src="./assets/about-me.svg" width="512" alt="JSDoc About Me card for Abhigyan Patnaik — B.Tech ECE at IIIT Naya Raipur, Intern at CERN Geneva and IUAC Delhi, focused on Embedded Systems, Edge AI, Algorithms, and Robotics." /> <img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" width="269" alt="GitHub Octocat GIF" />
+</p>
+
+</details>
 
 
 
