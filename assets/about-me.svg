@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 294" width="560" height="294" role="img" aria-label="About Abhigyan Patnaik">
+  <rect x="10" y="0.5" width="540" height="293" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <g font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, &#39;Liberation Mono&#39;, monospace" font-size="12.5" fill="#8b949e">
+    <text x="34" y="32">/**</text>
+    <text x="41.5" y="49">* Represents me.</text>
+    <text x="41.5" y="66">*</text>
+    <text x="41.5" y="83">* <tspan fill="#ff7b72">@constructor</tspan></text>
+    <text x="41.5" y="100">* <tspan fill="#ff7b72">@name</tspan> Abhigyan_Patnaik</text>
+    <text x="41.5" y="117">* <tspan fill="#ff7b72">@location</tspan> New Delhi, India.</text>
+    <text x="41.5" y="134">* <tspan fill="#ff7b72">@education</tspan> B.Tech Electronics &amp; Comm. Eng, IIIT Naya Raipur.</text>
+    <text x="41.5" y="151">* <tspan fill="#ff7b72">@experience</tspan> Intern @ CERN, Geneva | Intern @ IUAC, Delhi.</text>
+    <text x="41.5" y="168">* <tspan fill="#ff7b72">@specialization</tspan> Embedded Systems, Edge AI &amp; Algorithms.</text>
+    <text x="41.5" y="185">* <tspan fill="#ff7b72">@interests</tspan> Embedded Systems, Edge AI &amp; Robotics.</text>
+    <text x="41.5" y="202">* <tspan fill="#ff7b72">@hobbies</tspan> Chess, Guitar, Basketball.</text>
+    <text x="41.5" y="219">* <tspan fill="#ff7b72">@approachable</tspan> Yes, open to hardware &amp; AI collaborations.</text>
+    <text x="41.5" y="236">*</text>
+    <text x="41.5" y="253">* <tspan fill="#ff7b72">@returns</tspan> {<tspan fill="#e6edf3">Object</tspan>} Abhigyan.</text>
+    <text x="41.5" y="270">*/</text>
+  </g>
+</svg>
