@@ -35,7 +35,7 @@
  * Represents me.
  *
  * @constructor
- * @name Abhigyan_Patnaik
+ * @name Abhigyan Patnaik
  * @location New Delhi, India.
  * @education B.Tech Electronics & Comm. Eng, IIIT Naya Raipur.
  * @experience Intern @ CERN, Geneva | Intern @ IUAC, Delhi.
