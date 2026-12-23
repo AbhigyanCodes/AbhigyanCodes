@@ -22,6 +22,7 @@
   </div>
 </div>
 
+<!--
 <details open>
 <summary>About me</summary>
 
@@ -50,7 +51,7 @@
 </div>
 
 </details>
-
+-->
 
 <details open>
 <summary>About me</summary>
