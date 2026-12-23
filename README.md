@@ -9,8 +9,11 @@
 
 ![Top of pokeball](https://user-images.githubusercontent.com/44261381/209363264-ac854d3c-2cc2-44c4-928e-8a08d1013f46.png)
 
-<details>
+<details open>
+<!--
 <summary>Open profile</summary>
+-->
+<summary><strong><code>&nbsp;O P E N &nbsp; P R O F I L E&nbsp;</code></strong></summary>
 
 <br>
 <div>
@@ -19,7 +22,7 @@
   </div>
 </div>
 
-<details>
+<details open>
 <summary>About me</summary>
 
 <img align="right" alt="GIF" height="325px" src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" />
