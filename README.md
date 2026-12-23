@@ -53,43 +53,6 @@
 
 
 
-<details open>
-<summary>About me</summary>
-<br>
-
-<table width="100%">
-  <tr>
-    <td valign="top" align="left">
-
-```js
-/**
- * Represents me.
- *
- * @constructor
- * @name Abhigyan_Patnaik
- * @location New Delhi, India.
- * @education B.Tech Electronics & Comm. Eng, IIIT Naya Raipur.
- * @experience Intern @ CERN, Geneva | Intern @ IUAC, Delhi.
- * @specialization Embedded Systems, Edge AI & Algorithms.
- * @interests Embedded Systems, Edge AI & Robotics.
- * @hobbies Chess, Guitar, Basketball.
- * @approachable Yes, open to hardware & AI collaborations.
- *
- * @returns {Object} Abhigyan.
- */
-```
-
-  </td>
-    <td valign="middle" align="center" width="270">
-      <!--
-      <img src="https://cdn.simpleicons.org/github/E6EDF3" height="240" alt="GitHub" title="GitHub" />
-      -->
-      <img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" height="240" alt="GitHub" title="GitHub" />
-    </td>
-  </tr>
-</table>
-
-</details>
 
 
 
